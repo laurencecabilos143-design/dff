@@ -30,8 +30,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-          unzip -q wildmeadows-1.6.1-github.zip -d project
-
+          unzip -q .github/workflows/wildmeadows-1.6.1-github.zip -d project
       - name: Compile mod
         run: |
           cd project
